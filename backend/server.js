@@ -25,9 +25,7 @@ app.get("/api", async (req, res) => {
     );
     const data = await newsData.json();
     console.log(data);
-    res.json({
-      news: data,
-    });
+    res.json(data);
   } catch (error) {
     console.log(error);
   }
